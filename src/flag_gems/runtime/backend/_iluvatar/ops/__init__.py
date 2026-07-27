@@ -31,6 +31,7 @@ from .permute_copy import permute_copy
 from .repeat import repeat
 from .resolve_neg import resolve_neg
 from .scatter_add import scatter_add_
+from .special_hermite_polynomial_h import special_hermite_polynomial_h
 from .tile import tile
 from .var import var, var_correction, var_dim
 
@@ -55,6 +56,7 @@ __all__ = [
     "repeat",
     "resolve_neg",
     "scatter_add_",
+    "special_hermite_polynomial_h",
     "tile",
     "var",
     "var_correction",
