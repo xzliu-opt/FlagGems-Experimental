@@ -30,6 +30,7 @@ from .special_chebyshev_polynomial_w import (
     special_chebyshev_polynomial_w,
     special_chebyshev_polynomial_w_out,
 )
+from .special_gammainc import special_gammainc
 from .special_hermite_polynomial_h import special_hermite_polynomial_h
 from .tile import tile
 
@@ -54,6 +55,7 @@ __all__ = [
     "scatter_reduce_out",
     "special_chebyshev_polynomial_w",
     "special_chebyshev_polynomial_w_out",
+    "special_gammainc",
     "special_hermite_polynomial_h",
     "tile",
 ]
